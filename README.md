@@ -1,53 +1,90 @@
 <h1 align="center">Hi, I'm Tlotlego Edmund Baitsiwi 👋</h1>
-<h3 align="center">ICT Student • Cybersecurity Enthusiast • Python & Java Developer</h3>
+<h3 align="center">ICT Student • Future Cybersecurity Enthuasist • Java & Python Developer</h3>
 
 ---
 
 ### 👨‍💻 About Me
-- 📚 Currently studying **Diploma Information & Communication Technology In Communication Networks**
-- 🛡️ Building skills in **Cybersecurity**, **Networking**, and secure software design
-- 🧠 Interested in **ethical hacking**, digital forensics, and system security
-- 🐍 Experience with **Python**, **Flask**, **APIs**
-- ☕ Learning **Java** (OOP, backend concepts)
-- 🚀 Building real-world projects to grow my portfolio
+- 📚 Diploma in ICT (Communication Networks) student at CPUT  
+- 🛡️ Focused on **Cybersecurity, Networking, and Secure Systems**
+- 💡 I build tools that help **analyze, understand, and secure systems**
+- ⚙️ Working with **Java, Python, and backend development**
+- 🚀 Actively building real-world projects and sharing my journey
 
 ---
 
-### 🔧 Tech Stack & Tools
+### 🚀 Featured Project
+#### ⚓ NavalCode — AI Codebase Assistant
+> AI-powered CLI tool designed to analyze and understand codebases.
+
+- 🔍 Search across project files instantly  
+- 🤖 Ask questions about code and get AI explanations  
+- ⚙️ Built with **Java (CLI)** + **Python (AI engine)**  
+- 🔐 *(In progress)* Adding security analysis to detect risky code patterns  
+
+👉 **Goal:** Build a smart developer and cybersecurity assistant  
+
+---
+
+### 🛠️ Projects
+
+#### ⚓ NavalCode
+- AI-powered tool for analyzing and understanding codebases  
+- Combines Java and Python for automation and AI processing  
+- Focused on developer productivity and code intelligence  
+
+---
+
+#### 🔐 Password Strength Checker
+- Security-focused tool that evaluates password strength  
+- Uses regex, input validation, and complexity rules  
+- Demonstrates secure coding practices in Python  
+
+---
+
+#### 🌐 Portfolio Website
+- Personal developer portfolio to showcase projects  
+- Built with HTML, CSS, and deployed using GitHub Pages  
+- Demonstrates frontend development and project presentation  
+
+---
+
+#### 🌐 Port Scanner
+- Security-focused networking tool that scans TCP ports  
+- Identifies open services and potential attack surfaces  
+- Built using Python socket programming  
+
+---
+
+### 🔧 Tech Stack
+
 **Languages**
-- Python, Java, HTML/CSS, SQL
+- Python • Java • SQL • HTML • CSS  
 
-**Frameworks & Libraries**
-- Flask, Bootstrap
-
-**Tools**
-- Git & GitHub  
-- VS Code / Thonny  
-- SQLite / MongoDB  
-- Linux (basic)
+**Frameworks & Tools**
+- Flask • Git & GitHub • Bootstrap  
+- SQLite • MongoDB  
+- VS Code • Thonny  
+- Linux (Fundamentals)
 
 ---
 
-### 🛠️ Current Projects 
-- 🌐 **Portfolio Website** – showcasing my projects  
-- 🧰 **Edmund Tech Studio** – freelance web development brand  
+### 🎯 2026 Goals
+- 🧠 Master **Java & backend development**
+- 🔐 Build a **cybersecurity-focused application**
+- 🚀 Deploy **5+ production-ready projects**
+- 📈 Grow GitHub into a strong developer portfolio
 
 ---
 
-### 📌 Goals for 2026
-- Master **Java** and backend development  
-- Build a full cybersecurity-focused app  
-- Deploy 5+ real projects  
-- Grow my GitHub with clean and professional repos  
+### 📫 Contact
+- 📧 Email: tebaitsiwi@gmail.com  
+- 📱 Phone: 069 763 1945  
 
 ---
 
-### 📫 Contact Me
-- **Email:** tebaitsiwi@gmail.com  
-- **Phone:** 069 763 1945  
+### ⚡ Philosophy
+> “Don’t just write code — build tools that analyze and secure systems.”
 
 ---
 
-### 🌱 “Every project you build makes you better.”
-
-Thanks for visiting my profile! 
+⭐ *Open to learning opportunities, collaborations, and tech discussions*
