@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Tlotlego Edmund Baitsiwi 👋</h1>
-<h3 align="center">ICT Student • Future Cybersecurity Enthuasist • Java & Python Developer</h3>
+<h3 align="center">ICT Student • Future Cybersecurity Enthusiast • Java & Python Developer</h3>
 
 ---
 
